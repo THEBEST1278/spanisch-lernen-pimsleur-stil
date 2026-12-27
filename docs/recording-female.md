@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 723 recorded so far.
+For a woman: these are the forms a woman says. 0 of 756 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -923,3 +923,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dcbe4dd31e` | corazón | ko-ra-ßON | example for ó: Herz |  |
 | `56a08b6dae` | música | MU-ßi-ka | name of ú (letter) |  |
 | `413b54cff6` | número | NU-me-ro | example for ú: Nummer, Zahl |  |
+
+## Short texts
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bcd2bfb956` | abierto | a-BJER-to | Schilder in der Stadt: Geöffnet |  |
+| `dc83b01423` | cerrado hoy | ße-RRA-do oj | Schilder in der Stadt: Heute geschlossen |  |
+| `0b38ae7555` | salida | ßa-LI-da | Schilder in der Stadt: Ausgang |  |
+| `1d7f53dfb1` | baño | BA-njo | Schilder in der Stadt: Toilette |  |
+| `fb430e74e5` | farmacia | far-MA-ßja | Schilder in der Stadt: Apotheke |  |
+| `9bc461146a` | ¡hola! me llamo Ana. | ¡O-la! me JA-mo A-na. | Ana stellt sich vor: Hallo! Ich heiße Ana. |  |
+| `6fb98595e2` | vivo en Guadalajara. | BI-bo en gua-da-la-CHA-ra. | Ana stellt sich vor: Ich wohne in Guadalajara. |  |
+| `8bc0ba376f` | tengo treinta años y soy maestra. | TEN-go TREJN-ta A-njos i ßoj ma-ES-tra. | Ana stellt sich vor: Ich bin dreißig und Lehrerin. |  |
+| `2fcfaeb639` | estoy casada y tengo dos hijos. | es-TOJ ka-ßA-da i TEN-go dos I-chos. | Ana stellt sich vor: Ich bin verheiratet und habe zwei Kinder. |  |
+| `ed8401b64d` | me gusta la música. | me GUS-ta la MU-ßi-ka. | Ana stellt sich vor: Ich mag Musik. |  |
+| `aa9fae26cf` | por favor, ve al mercado. | por fa-BOR, be al mer-KA-do. | Die Einkaufsliste: Geh bitte zum Markt. |  |
+| `1006031f25` | necesitamos pan, leche y huevos. | ne-ße-ßi-TA-mos pan, LE-tsche i UE-bos. | Die Einkaufsliste: Wir brauchen Brot, Milch und Eier. |  |
+| `025354d241` | y un kilo de jitomates. | i un KI-lo de chi-to-MA-tes. | Die Einkaufsliste: Und ein Kilo Tomaten. |  |
+| `57392b7245` | no compres pescado: está muy caro. | no KOM-pres pes-KA-do: es-TA muj KA-ro. | Die Einkaufsliste: Kauf keinen Fisch: Er ist zu teuer. |  |
+| `603930175f` | ¡gracias! nos vemos en la noche. | ¡GRA-ßjas! nos BE-mos en la NO-tsche. | Die Einkaufsliste: Danke! Bis heute Abend. |  |
+| `6e1a3164f8` | ¡hola! ahora estoy en Oaxaca. | ¡O-la! a-O-ra es-TOJ en ua-CHA-ka. | Eine Nachricht aus Oaxaca: Hallo! Ich bin jetzt in Oaxaca. |  |
+| `d02a87e0e0` | es mi primera vez aquí, y está muy bonito. | es mi pri-ME-ra bes a-KI, i es-TA muj bo-NI-to. | Eine Nachricht aus Oaxaca: Ich bin zum ersten Mal hier, und es ist sehr schön. |  |
+| `0f0f3b297e` | ayer fui al museo. | a-JER fui al mu-ßE-o. | Eine Nachricht aus Oaxaca: Gestern war ich im Museum. |  |
+| `c282defb51` | la comida está muy buena y es barata. | la ko-MI-da es-TA muj BUE-na i es ba-RA-ta. | Eine Nachricht aus Oaxaca: Das Essen ist sehr gut, und es ist billig. |  |
+| `e98f0fe0d8` | mañana va a llover, entonces me quedo en el hotel. | ma-NJA-na ba a jo-BER, en-TON-ßes me KE-do en el o-TEL. | Eine Nachricht aus Oaxaca: Morgen wird es regnen, also bleibe ich im Hotel. |  |
+| `02bbec68eb` | ¡te extraño! | ¡te eks-TRA-njo! | Eine Nachricht aus Oaxaca: Ich vermisse dich! |  |
+| `05a8be201d` | ¡hola, mi amor! ¿cómo estás hoy? | ¡O-la, mi a-MOR! ¿KO-mo es-TAS oj? | Eine Nachricht von Oma: Hallo, mein Schatz! Wie geht es dir heute? |  |
+| `e1fa37c058` | tu mamá dice que tienes fiebre. | tu ma-MA DI-ße ke TJE-nes FJE-bre. | Eine Nachricht von Oma: Deine Mama sagt, du hast Fieber. |  |
+| `71376d0dc3` | toma té y duerme mucho. | TO-ma te i DUER-me MU-tscho. | Eine Nachricht von Oma: Trink Tee und schlaf viel. |  |
+| `7fa95e85a7` | no vayas al trabajo mañana. | no BA-jas al tra-BA-cho ma-NJA-na. | Eine Nachricht von Oma: Geh morgen nicht zur Arbeit. |  |
+| `311db5dbfe` | oro por ti todos los días. | O-ro por ti TO-dos los DI-as. | Eine Nachricht von Oma: Ich bete jeden Tag für dich. |  |
+| `1e476524a7` | ¡que te mejores! ¡Dios te bendiga! | ¡ke te me-CHO-res! ¡djos te ben-DI-ga! | Eine Nachricht von Oma: Gute Besserung. Gott segne dich! |  |
+| `e6034f169e` | un día, Lupita fue al mercado. | un DI-a, lu-PI-ta fue al mer-KA-do. | Das verlorene Portemonnaie: Eines Tages ging Lupita zum Markt. |  |
+| `90cc4bf69f` | de repente dijo: "¿dónde está mi cartera?" | de rre-PEN-te DI-cho: "¿DON-de es-TA mi kar-TE-ra?" | Das verlorene Portemonnaie: Plötzlich sagte sie: „Wo ist mein Portemonnaie?“ |  |
+| `7aa03499da` | estaba muy preocupada. | es-TA-ba muj pre-o-ku-PA-da. | Das verlorene Portemonnaie: Sie war sehr besorgt. |  |
+| `58eec6f4b1` | un señor dijo: "¿es su cartera?" | un ße-NJOR DI-cho: "¿es ßu kar-TE-ra?" | Das verlorene Portemonnaie: Ein Mann sagte: „Ist das Ihr Portemonnaie?“ |  |
+| `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡ßi! ¡GRA-ßjas!", DI-cho lu-PI-ta. | Das verlorene Portemonnaie: „Ja! Danke!“, sagte Lupita. |  |
+| `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL es-TA-ba kon-TEN-ta. "¡GRA-ßjas a djos!" | Das verlorene Portemonnaie: Am Ende war sie glücklich. „Gott sei Dank!“ |  |

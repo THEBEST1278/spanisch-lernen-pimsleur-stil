@@ -601,3 +601,25 @@ window.LEXICON = {
   "yo": {"en":"ich","match":["ich"]},
   "zócalo": {"en":"Hauptplatz","match":["hauptplatz"]},
 };
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Ana": { en: "Ana (ein Name)", match: ["ana"] },
+  "ve": { en: "geh! (zu Freunden)", match: ["geh"] },
+  "mercado": { en: "ein Markt", match: ["markt"] },
+  "necesitamos": { en: "wir brauchen", match: ["wir brauchen"] },
+  "huevos": { en: "Eier", match: ["eier"] },
+  "compres": { en: "kauf (nicht)", match: ["kauf"] },
+  "pescado": { en: "Fisch (zum Essen)", match: ["fisch"] },
+  "buena": { en: "gut", match: ["gut"] },
+  "barata": { en: "billig", match: ["billig"] },
+  "amor": { en: "Liebe, mein Schatz", match: ["mein schatz"] },
+  "fiebre": { en: "Fieber", match: ["fieber"] },
+  "toma": { en: "trink, nimm", match: ["trink"] },
+  "duerme": { en: "schlaf!; (er, sie) schläft", match: ["schlaf"] },
+  "vayas": { en: "geh (nicht)", match: ["geh"] },
+  "Lupita": { en: "Lupita (ein Name, von Guadalupe)", match: ["lupita"] },
+  "dijo": { en: "(er, sie) sagte", match: ["sagte"] },
+  "estaba": { en: "(er, sie) war", match: ["war"] },
+  "señor": { en: "ein Herr", match: [] },
+});

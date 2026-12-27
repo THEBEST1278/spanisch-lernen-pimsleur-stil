@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 719 of 723 recorded so far.
+For a man: these are the forms a man says. 719 of 739 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -923,3 +923,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dcbe4dd31e` | corazón | ko-ra-ßON | example for ó: Herz | yes |
 | `56a08b6dae` | música | MU-ßi-ka | name of ú (letter) | yes |
 | `413b54cff6` | número | NU-me-ro | example for ú: Nummer, Zahl | yes |
+
+## Short texts
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bcd2bfb956` | abierto | a-BJER-to | Schilder in der Stadt: Geöffnet |  |
+| `dc83b01423` | cerrado hoy | ße-RRA-do oj | Schilder in der Stadt: Heute geschlossen |  |
+| `0b38ae7555` | salida | ßa-LI-da | Schilder in der Stadt: Ausgang |  |
+| `1d7f53dfb1` | baño | BA-njo | Schilder in der Stadt: Toilette |  |
+| `fb430e74e5` | farmacia | far-MA-ßja | Schilder in der Stadt: Apotheke |  |
+| `a604b86418` | ¡hola! perdón, llego tarde. | ¡O-la! per-DON, JE-go TAR-de. | Ein Freund kommt zu spät: Hallo! Entschuldige, ich bin spät dran. |  |
+| `ea8963a5c6` | está lloviendo mucho. | es-TA jo-BJEN-do MU-tscho. | Ein Freund kommt zu spät: Es regnet sehr. |  |
+| `8f64164d97` | estoy en el camión. | es-TOJ en el ka-MJON. | Ein Freund kommt zu spät: Ich bin im Bus. |  |
+| `653607a518` | llego al café en diez minutos. | JE-go al ka-FE en djes mi-NU-tos. | Ein Freund kommt zu spät: In zehn Minuten bin ich im Café. |  |
+| `3515e495e6` | ¡tengo mucha hambre! ¡hasta luego! | ¡TEN-go MU-tscha AM-bre! ¡AS-ta LUE-go! | Ein Freund kommt zu spät: Ich habe großen Hunger! Bis gleich! |  |
+| `e6034f169e` | un día, Lupita fue al mercado. | un DI-a, lu-PI-ta fue al mer-KA-do. | Das verlorene Portemonnaie: Eines Tages ging Lupita zum Markt. |  |
+| `90cc4bf69f` | de repente dijo: "¿dónde está mi cartera?" | de rre-PEN-te DI-cho: "¿DON-de es-TA mi kar-TE-ra?" | Das verlorene Portemonnaie: Plötzlich sagte sie: „Wo ist mein Portemonnaie?“ |  |
+| `7aa03499da` | estaba muy preocupada. | es-TA-ba muj pre-o-ku-PA-da. | Das verlorene Portemonnaie: Sie war sehr besorgt. |  |
+| `58eec6f4b1` | un señor dijo: "¿es su cartera?" | un ße-NJOR DI-cho: "¿es ßu kar-TE-ra?" | Das verlorene Portemonnaie: Ein Mann sagte: „Ist das Ihr Portemonnaie?“ |  |
+| `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡ßi! ¡GRA-ßjas!", DI-cho lu-PI-ta. | Das verlorene Portemonnaie: „Ja! Danke!“, sagte Lupita. |  |
+| `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL es-TA-ba kon-TEN-ta. "¡GRA-ßjas a djos!" | Das verlorene Portemonnaie: Am Ende war sie glücklich. „Gott sei Dank!“ |  |
