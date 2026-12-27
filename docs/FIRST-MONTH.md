@@ -26,3 +26,9 @@ sehen wollen. 15 bis 30 Minuten am Tag.
 
 - **Laute › Lesen:** die Sätze, die du schon nach Gehör kannst, auf Spanisch geschrieben, zum lauten Lesen.
 - Einheiten 23 bis 28, dann die Stufe A2: die Vergangenheit, Pläne, wollen und müssen, dein Tag, eine Geschichte erzählen.
+
+## Danach: B1
+
+Einheiten 39 bis 50: Geschichten mit *fui* und *iba*, Wünsche (*quiero que vengas*), was wäre wenn (*si tuviera tiempo,
+iría*) und echte Situationen wie eine Wohnung mieten oder ein Vorstellungsgespräch. Die Gespräche sind länger. Wenn dir
+die Verben zu viel werden, geh erst eine Woche zurück zu den Einheiten 29 bis 38.

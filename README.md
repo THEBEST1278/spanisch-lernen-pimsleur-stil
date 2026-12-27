@@ -37,7 +37,7 @@ in [record.html](record.html), siehe [docs/RECORDING-GUIDE.md](docs/RECORDING-GU
 
 ## Stand
 
-- **38 Einheiten, A1 und A2:** 407 Sätze, 38 Gespräche, 85 neue Hörsätze, 6 Lieder.
+- **50 Einheiten, A1, A2 und B1:** 551 Sätze, 50 Gespräche, 145 neue Hörsätze, 12 kurze Texte, 6 Lieder.
 - Jeden Satz sollte ein Muttersprachler prüfen: [docs/REVIEW.md](docs/REVIEW.md).
 
 ## Anki-Stapel

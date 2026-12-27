@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Spanisch lernen nach Gehör</title>
   <meta name="description" content="Kostenloser Kurs für mexikanisches Spanisch nach Gehör: hören, laut erinnern, das Ohr für schwierige Laute schulen und in wachsenden Abständen wiederholen.">
-  <link rel="stylesheet" href="app/style.css?v=8">
+  <link rel="stylesheet" href="app/style.css?v=9">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#c4006a">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -87,7 +87,7 @@
           <ol id="todaySteps" class="today-steps"></ol>
         </div>
         <div id="ankiNudge" class="card anki-nudge">
-          <p class="small"><b>Extra-Wiederholung mit Anki.</b> Den ganzen Kurs gibt es auch als <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>-Stapel, mit denselben Aufnahmen: mehr Übung auf Handy oder Computer, zusätzlich zu den Lektionen hier. <a href="https://github.com/THEBEST1278/spanisch-lernen-pimsleur-stil/releases/download/anki/Spanisch-lernen-nach-Gehor.apkg">Stapel herunterladen</a> <span class="muted">(18 MB)</span></p>
+          <p class="small"><b>Extra-Wiederholung mit Anki.</b> Den ganzen Kurs gibt es auch als <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>-Stapel, mit denselben Aufnahmen: mehr Übung auf Handy oder Computer, zusätzlich zu den Lektionen hier. <a href="https://github.com/THEBEST1278/spanisch-lernen-pimsleur-stil/releases/download/anki/Spanisch-lernen-nach-Gehor.apkg">Stapel herunterladen</a> <span class="muted">(29 MB)</span></p>
           <button id="ankiNudgeHide" class="link" type="button" aria-label="Ausblenden">✕</button>
         </div>
         <script>
@@ -130,6 +130,7 @@
       <nav class="seg" role="tablist" aria-label="Lektionen nach Stufe">
         <button role="tab" data-pane="A1">A1 · Anfänger</button>
         <button role="tab" data-pane="A2">A2 · Grundstufe</button>
+        <button role="tab" data-pane="B1">B1 · Mittelstufe</button>
       </nav>
       <p class="eyebrow">Sprechen · <span id="statTalk">0</span> Lektionen gemacht</p>
       <h1 class="next-title" id="talkNext"></h1>
@@ -139,6 +140,7 @@
 
       <div class="pane" data-pane="A1" role="tabpanel"><div id="lessonListA1"></div></div>
       <div class="pane" data-pane="A2" role="tabpanel" hidden><div id="lessonListA2"></div></div>
+      <div class="pane" data-pane="B1" role="tabpanel" hidden><div id="lessonListB1"></div></div>
     </section>
     <section id="song" class="view" hidden>
       <h1>Lieder</h1>
@@ -358,7 +360,7 @@
         <div class="card">
           <h2 class="card-title">Anki-Stapel</h2>
           <p class="small">Willst du zwischen den Lektionen mehr wiederholen? Alle Sätze, Gesprächszeilen, neuen Sätze, Wortfamilien und Laute dieses Kurses gibt es auch als <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>-Stapel, mit einem Unterstapel pro Einheit und denselben Aufnahmen. Jeder Satz hat zwei Karten: von Deutsch nach Spanisch und von Spanisch nach Deutsch. Wenn du später einen neueren Stapel importierst, werden deine Karten aktualisiert und dein Fortschritt bleibt.</p>
-          <p class="small"><a href="https://github.com/THEBEST1278/spanisch-lernen-pimsleur-stil/releases/download/anki/Spanisch-lernen-nach-Gehor.apkg">Anki-Stapel herunterladen</a> (etwa 18 MB)</p>
+          <p class="small"><a href="https://github.com/THEBEST1278/spanisch-lernen-pimsleur-stil/releases/download/anki/Spanisch-lernen-nach-Gehor.apkg">Anki-Stapel herunterladen</a> (etwa 29 MB)</p>
         </div>
         <div class="card">
           <h2 class="card-title">So funktioniert es</h2>
@@ -487,20 +489,20 @@
     <button id="wordCardClose" class="icon wc-close" aria-label="Schließen">✕</button>
     <div id="wordCardBody"></div>
   </div>
-  <script src="app/lang.js?v=8"></script>
-  <script src="app/course.js?v=8"></script>
-  <script src="app/dialogues.js?v=8"></script>
-  <script src="app/songs.js?v=8"></script>
-  <script src="app/letters.js?v=8"></script>
-  <script src="app/audio-manifest.js?v=8"></script>
-  <script src="app/audio-timing.js?v=8"></script>
-  <script src="app/audio-fixed.js?v=8"></script>
-  <script src="app/native-audio.js?v=8"></script>
-  <script src="app/etymology.js?v=8"></script>
-  <script src="app/lexicon.js?v=8"></script>
-  <script src="app/tones.js?v=8"></script>
-  <script src="app/drills.js?v=8"></script>
-  <script src="app/texts.js?v=8"></script>
-  <script src="app/app.js?v=8"></script>
+  <script src="app/lang.js?v=9"></script>
+  <script src="app/course.js?v=9"></script>
+  <script src="app/dialogues.js?v=9"></script>
+  <script src="app/songs.js?v=9"></script>
+  <script src="app/letters.js?v=9"></script>
+  <script src="app/audio-manifest.js?v=9"></script>
+  <script src="app/audio-timing.js?v=9"></script>
+  <script src="app/audio-fixed.js?v=9"></script>
+  <script src="app/native-audio.js?v=9"></script>
+  <script src="app/etymology.js?v=9"></script>
+  <script src="app/lexicon.js?v=9"></script>
+  <script src="app/tones.js?v=9"></script>
+  <script src="app/drills.js?v=9"></script>
+  <script src="app/texts.js?v=9"></script>
+  <script src="app/app.js?v=9"></script>
 </body>
 </html>

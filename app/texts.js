@@ -83,4 +83,67 @@ window.TEXTS = [
     ["Was war weg?", "Ihr Portemonnaie", "Ihr Handy", "Ihr Schlüssel"],
     ["Wer hatte es?", "Ein Mann", "Eine Freundin", "Ihr Mann"],
   ] },
+  // ----- B1 -----
+  { key: "grandma-story", level: "B1", after: "used-to", voice: "female", title: "Als ich ein Mädchen war", kind: "Eine Erinnerung", lines: [
+    ["cuando era niña, vivía en un pueblo muy chico.", "KUAN-do E-ra NI-nja, bi-BI-a en un PUE-blo muj TSCHI-ko.", "Als ich ein Mädchen war, lebte ich in einem sehr kleinen Ort."],
+    ["no había luz, y en la noche mi papá nos contaba historias.", "no a-BI-a lus, i en la NO-tsche mi pa-PA nos kon-TA-ba is-TO-rjas.", "Es gab keinen Strom, und abends erzählte uns mein Papa Geschichten."],
+    ["mis hermanos y yo caminábamos una hora para llegar a la escuela.", "mis er-MA-nos i jo ka-mi-NA-ba-mos U-na O-ra PA-ra je-GAR a la es-KUE-la.", "Meine Geschwister und ich gingen eine Stunde zu Fuß zur Schule."],
+    ["un día empezó a llover y el río creció mucho.", "un DI-a em-pe-ßO a jo-BER i el RRI-o kre-ßJO MU-tscho.", "Eines Tages fing es an zu regnen, und der Fluss stieg stark an."],
+    ["no podíamos regresar, y un señor nos llevó en su caballo.", "no po-DI-a-mos rre-gre-ßAR, i un ße-NJOR nos je-BO en ßu ka-BA-jo.", "Wir konnten nicht zurück, und ein Mann nahm uns auf seinem Pferd mit."],
+    ["hoy hay un puente, pero todavía me acuerdo de ese caballo.", "oj ai un PUEN-te, PE-ro to-da-BI-a me a-KUER-do de E-ße ka-BA-jo.", "Heute gibt es eine Brücke, aber an dieses Pferd erinnere ich mich noch."],
+  ], questions: [
+    ["Wie kamen die Kinder zur Schule?", "Zu Fuß", "Mit dem Bus", "Zu Pferd"],
+    ["Warum konnten sie nicht nach Hause?", "Der Fluss war gestiegen", "Es war dunkel", "Die Brücke war kaputt"],
+    ["Was gibt es heute, das es damals nicht gab?", "Eine Brücke", "Eine Schule", "Einen Fluss"],
+  ] },
+  { key: "apartment-ad", level: "B1", after: "renting", voice: "male", title: "Wohnung zu vermieten", kind: "Eine Anzeige", lines: [
+    ["se renta departamento en el centro, cerca del metro.", "ße RREN-ta de-par-ta-MEN-to en el ßEN-tro, ßER-ka del ME-tro.", "Wohnung im Zentrum zu vermieten, nah an der U-Bahn."],
+    ["dos recámaras, un baño y cocina con estufa y refri.", "dos rre-KA-ma-ras, un BA-njo i ko-ßI-na kon es-TU-fa i RRE-fri.", "Zwei Schlafzimmer, ein Bad und Küche mit Herd und Kühlschrank."],
+    ["renta: ocho mil pesos al mes, más un mes de depósito.", "RREN-ta: O-tscho mil PE-ßos al mes, mas un mes de de-PO-ßi-to.", "Miete: achttausend Pesos im Monat, plus eine Monatsmiete Kaution."],
+    ["el agua está incluida; la luz y el internet, no.", "el A-gua es-TA in-KLUI-da; la lus i el in-ter-NET, no.", "Wasser ist inbegriffen, Strom und Internet nicht."],
+    ["no se aceptan mascotas.", "no ße a-ßEP-tan mas-KO-tas.", "Keine Haustiere."],
+    ["para verlo, llame después de las seis de la tarde.", "PA-ra BER-lo, JA-me des-PUES de las ßejs de la TAR-de.", "Für eine Besichtigung bitte nach sechs Uhr abends anrufen."],
+  ], questions: [
+    ["Du hast einen Hund. Kannst du sie mieten?", "Nein, Haustiere sind nicht erlaubt", "Ja", "Nur mit mehr Kaution"],
+    ["Was zahlst du extra?", "Strom und Internet", "Wasser", "Nichts"],
+    ["Wann sollst du anrufen?", "Nach sechs Uhr abends", "Vor sechs", "Am Morgen"],
+  ] },
+  { key: "complaint-mail", level: "B1", after: "complaints", voice: "female", title: "Eine E-Mail an ein Geschäft", kind: "Eine E-Mail", lines: [
+    ["buenos días. hace dos semanas compré una lámpara en su tienda.", "BUE-nos DI-as. A-ße dos ße-MA-nas kom-PRE U-na LAM-pa-ra en ßu TJEN-da.", "Guten Morgen. Vor zwei Wochen habe ich in Ihrem Geschäft eine Lampe gekauft."],
+    ["me dijeron que llegaba en tres días, pero llegó ayer.", "me di-CHE-ron ke je-GA-ba en tres DI-as, PE-ro je-GO a-JER.", "Man sagte mir, dass sie in drei Tagen kommt, aber sie kam gestern."],
+    ["además, llegó rota y no es del color que pedí.", "a-de-MAS, je-GO RRO-ta i no es del ko-LOR ke pe-DI.", "Außerdem kam sie kaputt an und hat nicht die Farbe, die ich bestellt habe."],
+    ["llamé dos veces, pero nadie me ayudó.", "ja-ME dos BE-ßes, PE-ro NA-dje me a-ju-DO.", "Ich habe zweimal angerufen, aber niemand hat mir geholfen."],
+    ["quisiera que me la cambiaran o que me devolvieran mi dinero.", "ki-ßJE-ra ke me la kam-BJA-ran o ke me de-bol-BJE-ran mi di-NE-ro.", "Ich möchte, dass Sie sie umtauschen oder mir mein Geld zurückgeben."],
+    ["gracias por su ayuda. Ana Torres", "GRA-ßjas por ßu a-JU-da. A-na TO-rres", "Danke für Ihre Hilfe. Ana Torres"],
+  ], questions: [
+    ["Was hat Ana gekauft?", "Eine Lampe", "Einen Tisch", "Ein Telefon"],
+    ["Wie viel stimmt an der Lampe selbst nicht?", "Zwei Dinge: kaputt und die falsche Farbe", "Eins: sie war kaputt", "Nichts: sie kam nur zu spät"],
+    ["Was möchte sie?", "Eine neue oder ihr Geld zurück", "Einen Rabatt", "Einen Anruf"],
+  ] },
+  { key: "lost-wallet", level: "B1", after: "he-said", voice: "male", title: "Die Brieftasche", kind: "Eine Geschichte", lines: [
+    ["Mateo iba en el camión cuando vio una cartera en el piso.", "ma-TE-o I-ba en el ka-MJON KUAN-do bjo U-na kar-TE-ra en el PI-ßo.", "Mateo saß im Bus, als er auf dem Boden eine Brieftasche sah."],
+    ["adentro había mucho dinero y la foto de una familia.", "a-DEN-tro a-BI-a MU-tscho di-NE-ro i la FO-to de U-na fa-MI-lja.", "Drinnen waren viel Geld und das Foto einer Familie."],
+    ["un amigo le dijo: si yo fuera tú, no diría nada.", "un a-MI-go le DI-cho: ßi jo FUE-ra tu, no di-RI-a NA-da.", "Ein Freund sagte ihm: Wenn ich du wäre, würde ich nichts sagen."],
+    ["pero Mateo buscó la dirección y fue a la casa esa misma noche.", "PE-ro ma-TE-o bus-KO la di-rek-ßJON i fue a la KA-ßa E-ßa MIS-ma NO-tsche.", "Aber Mateo suchte die Adresse und ging noch am selben Abend zu dem Haus."],
+    ["abrió una señora. cuando vio la cartera, empezó a llorar.", "a-BRJO U-na ße-NJO-ra. KUAN-do bjo la kar-TE-ra, em-pe-ßO a jo-RAR.", "Eine Frau machte auf. Als sie die Brieftasche sah, fing sie an zu weinen."],
+    ["le contó que era el dinero para la operación de su hijo.", "le kon-TO ke E-ra el di-NE-ro PA-ra la o-pe-ra-ßJON de ßu I-cho.", "Sie erzählte ihm, dass es das Geld für die Operation ihres Sohnes war."],
+    ["le preguntó cómo le podía pagar. él dijo: con un café.", "le pre-gun-TO KO-mo le po-DI-a pa-GAR. el DI-cho: kon un ka-FE.", "Sie fragte ihn, wie sie es ihm danken könne. Er sagte: mit einem Kaffee."],
+  ], questions: [
+    ["Wo hat Mateo die Brieftasche gefunden?", "In einem Bus", "In einem Café", "Im Haus der Frau"],
+    ["Was sollte er nach Meinung seines Freundes tun?", "Nichts sagen", "Zur Polizei gehen", "Die Adresse suchen"],
+    ["Wofür war das Geld?", "Für die Operation eines Sohnes", "Für eine Reise", "Für die Miete"],
+    ["Worum bat Mateo?", "Um einen Kaffee", "Um Geld", "Um nichts"],
+  ] },
+  { key: "prayer-letter", level: "B1", after: "sharing-faith", voice: "female", title: "Nachrichten von einer Freundin", kind: "Ein Brief", lines: [
+    ["querida Sara: espero que tú y tu familia estén bien.", "ke-RI-da ßA-ra: es-PE-ro ke tu i tu fa-MI-lja es-TEN bjen.", "Liebe Sara: Ich hoffe, dir und deiner Familie geht es gut."],
+    ["te cuento que mi mamá ya salió del hospital, gracias a Dios.", "te KUEN-to ke mi ma-MA ja ßa-LJO del os-pi-TAL, GRA-ßjas a djos.", "Ich wollte dir erzählen, dass meine Mama jetzt aus dem Krankenhaus ist, Gott sei Dank."],
+    ["cuando estaba enferma, yo tenía mucho miedo y no podía dormir.", "KUAN-do es-TA-ba en-FER-ma, jo te-NI-a MU-tscho MJE-do i no po-DI-a dor-MIR.", "Als sie krank war, hatte ich große Angst und konnte nicht schlafen."],
+    ["una noche leí un versículo: no tengas miedo, porque yo estoy contigo.", "U-na NO-tsche le-I un ber-ßI-ku-lo: no TEN-gas MJE-do, POR-ke jo es-TOJ kon-TI-go.", "Eines Nachts las ich einen Vers: Fürchte dich nicht, denn ich bin mit dir."],
+    ["desde ese día sentí paz. sé que estabas orando por nosotros.", "DES-de E-ße DI-a ßen-TI pas. ße ke es-TA-bas o-RAN-do por no-ßO-tros.", "Seit diesem Tag fühlte ich Frieden. Ich weiß, dass du für uns gebetet hast."],
+    ["ojalá pudieras venir en Navidad. ¡te extrañamos!", "o-cha-LA pu-DJE-ras be-NIR en na-bi-DAD. ¡te eks-tra-NJA-mos!", "Ich wünschte, du könntest an Weihnachten kommen. Wir vermissen dich!"],
+  ], questions: [
+    ["Wie geht es der Mutter jetzt?", "Sie ist aus dem Krankenhaus", "Sie ist noch im Krankenhaus", "Sie besucht Sara"],
+    ["Was half der Freundin, Frieden zu finden?", "Ein Vers, den sie las", "Ein Medikament", "Ein Anruf"],
+    ["Was wünscht sie sich?", "Dass Sara an Weihnachten kommt", "Dass Sara mehr schreibt", "Dass sie reisen kann"],
+  ] },
 ];
