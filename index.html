@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Spanisch lernen nach Gehör</title>
   <meta name="description" content="Kostenloser Kurs für mexikanisches Spanisch nach Gehör: hören, laut erinnern, das Ohr für schwierige Laute schulen und in wachsenden Abständen wiederholen.">
-  <link rel="stylesheet" href="app/style.css?v=4">
+  <link rel="stylesheet" href="app/style.css?v=5">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#c4006a">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -78,6 +78,7 @@
           <button id="startNew">Nur neue Wörter</button>
         </div>
         <p id="estimate" class="muted small center"></p>
+        <p id="forecast" class="muted small center"></p>
         <div id="today" class="card today">
           <div class="today-head">
             <h2 class="card-title">Heute</h2>
@@ -168,6 +169,7 @@
           <button id="startLettersNew">Nur neue Laute</button>
         </div>
         <p id="lettersEstimate" class="muted small center"></p>
+        <p id="lettersForecast" class="muted small center"></p>
         <p class="muted small">Spanisch spricht man fast genau so, wie man es schreibt. Dieser Bereich zeigt dir in kurzen Schritten, wie: zuerst die fünf Vokale, immer kurz und klar, dann die Schreibungen, die anders klingen als im Deutschen (<span lang="es">j</span>, <span lang="es">ll</span>, <span lang="es">ñ</span>, <span lang="es">z</span>, <span lang="es">v</span>), das gerollte <span lang="es">rr</span> und die Akzente, die die starke Silbe zeigen. Jede Schreibung siehst du groß, während du sie in einem Schlüsselwort hörst. Zwei Karten pro Laut: <i>Wie spricht man das?</i> zum Lesen, <i>Welche Schreibung macht diesen Laut?</i> zum Schreiben. Mit <b>Auto</b> hörst du ohne Tippen. <b>Lesen</b> gibt dir Sätze, die du schon nach Gehör kannst, zum lauten Vorlesen.</p>
 
         <h2 class="card-title section-title">Alle Laute</h2>
@@ -240,6 +242,24 @@
         <p class="small">Sätze, die du noch nie gehört hast, aus Wörtern, die du schon kennst. Hör zu und wähle, was sie bedeuten. Sie kommen in den Lektionen nicht vor, also musst du sie verstehen, nicht erinnern.</p>
         <p id="sentenceStats" class="muted small"></p>
         <button id="startSentences" class="primary wide-btn">▶&nbsp; Starten · 10 Sätze</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Bau den Satz</h2>
+        <p class="small">Du siehst die Bedeutung. Sag den Satz laut und bring dann die Wörter in die richtige Reihenfolge; zwei gehören nicht dazu. Tippe auf ein Wort, um es zu hören.</p>
+        <p id="sentenceBuildStats" class="muted small"></p>
+        <button id="startSentenceBuild" class="primary wide-btn">▶&nbsp; Starten · 8 Sätze</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Füll die Lücke</h2>
+        <p class="small">Ein Satz, in dem ein Wort fehlt, und seine Bedeutung. Wähle das passende Wort.</p>
+        <p id="clozeStats" class="muted small"></p>
+        <button id="startCloze" class="primary wide-btn">▶&nbsp; Starten · 10 Sätze</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Schreib, was du hörst</h2>
+        <p class="small">Diktat. Du hörst einen Satz und siehst nichts dazu. Setz ihn Wort für Wort zusammen; tippe auf den Kreis, um ihn so oft zu hören, wie du willst.</p>
+        <p id="dictationStats" class="muted small"></p>
+        <button id="startDictation" class="primary wide-btn">▶&nbsp; Starten · 8 Sätze</button>
       </div>
     </section>
     <section id="more" class="view" hidden>
@@ -339,7 +359,7 @@
           <h2 class="card-title">So funktioniert es</h2>
           <p class="small"><b>Wörter</b> sind Audiokarten mit wachsenden Abständen. Jeder Satz hat zwei Karten: <i>Was bedeutet das?</i> schult das Ohr, <i>Wie sagt man…?</i> schult den Mund. Jede Karte kommt kurz bevor du sie vergisst. Bewerte sie mit Nochmal, Gut oder Leicht; <b>Auto</b> blendet die Knöpfe aus, bewertet alles mit Gut und läuft weiter. <b>Kann ich schon</b> überspringt einen Satz für eine Woche. <b>Lernen</b> neben einer Einheit in der Liste beginnt sie sofort (und das tägliche Starten macht damit weiter); <b>Wiederholen</b> geht eine fertige Einheit zur Übung noch einmal durch, ohne ihren Plan zu ändern.</p>
           <p class="small"><b>Laute</b> zeigt, wie man Spanisch schreibt und spricht: die fünf Vokale, die Schreibungen, die anders klingen als im Deutschen, und die Akzente. <b>Laute › Karten</b> sind schnelle Karten dazu. <b>Laute › Lesen</b> gibt dir Sätze, die du schon nach Gehör kannst, zum lauten Vorlesen.</p>
-          <p class="small"><b>Hören</b> ist Übung, die die App für dich prüft. <i>Zu ihm oder zu ihr?</i> schult das Ohr für das Ende, das sich ändert: <span lang="es">cansado</span>, <span lang="es">cansada</span>. <i>Schwierige Laute</i> spielt eines von zwei Wörtern, die sich nur in einem Laut unterscheiden: <span lang="es">pero</span> oder <span lang="es">perro</span>, <span lang="es">peso</span> oder <span lang="es">beso</span>. <i>Neue Sätze</i> spielt einen Satz, den du noch nie gehört hast, aus Wörtern, die du kennst, und fragt, was er bedeutet.</p>
+          <p class="small"><b>Hören</b> ist Übung, die die App für dich prüft. <i>Zu ihm oder zu ihr?</i> schult das Ohr für das Ende, das sich ändert: <span lang="es">cansado</span>, <span lang="es">cansada</span>. <i>Schwierige Laute</i> spielt eines von zwei Wörtern, die sich nur in einem Laut unterscheiden: <span lang="es">pero</span> oder <span lang="es">perro</span>, <span lang="es">peso</span> oder <span lang="es">beso</span>. <i>Neue Sätze</i> spielt einen Satz, den du noch nie gehört hast, aus Wörtern, die du kennst, und fragt, was er bedeutet. Dieselben Sätze kommen in drei weiteren Übungen vor: Bei <i>Bau den Satz</i> siehst du die Bedeutung und ordnest die Wörter, bei <i>Füll die Lücke</i> wählst du das fehlende Wort, und <i>Schreib, was du hörst</i> ist ein Diktat.</p>
           <p class="small"><b>Wörter › Familien</b> zeigt, wie aus deutschen Wörtern spanische werden (Information, <span lang="es">información</span>), und die falschen Freunde: <span lang="es">regalo</span> ist ein Geschenk, kein Regal.</p>
           <p class="small"><b>Lieder</b> bringt dir ein Lied Zeile für Zeile nach Gehör bei. Seine Schlüsselwörter kommen auch in Wörter.</p>
           <p class="small"><b>Sprechen</b> ist eine Lektion im Pimsleur-Stil für jede Einheit, 20 bis 30 Minuten, ohne Tippen:</p>
@@ -364,7 +384,7 @@
           </ul>
           <h3 class="card-title" style="margin-top:12px">Die Stimmen</h3>
           <p class="small">Viele Sätze spricht ein echter Muttersprachler aus Mexiko. Den Rest sprechen Computerstimmen von Microsoft in mexikanischem Spanisch, Jorge (hier Diego) und Dalia (Sofía): Sie klingen klar und natürlich, sind aber keine Menschen. Neue Aufnahmen ersetzen sie Satz für Satz. Der Schalter dafür steht in den Einstellungen: <b>Aufnahmen von Muttersprachlern abspielen</b>. Die Erzählstimme ist die deutsche Stimme deines Geräts.</p>
-          <p class="muted small">Tasten: <kbd>1</kbd> Nochmal · <kbd>2</kbd> Gut · <kbd>3</kbd> Leicht · <kbd>N</kbd> weiter · <kbd>K</kbd> kann ich schon · <kbd>A</kbd> Auto · <kbd>V</kbd> Stimme · <kbd>R</kbd> wiederholen · <kbd>Leertaste</kbd> Pause · <kbd>Esc</kbd> beenden</p>
+          <p class="muted small">Tasten: <kbd>1</kbd> Nochmal · <kbd>2</kbd> Gut · <kbd>3</kbd> Leicht · <kbd>N</kbd> weiter · <kbd>K</kbd> kann ich schon · <kbd>A</kbd> Auto · <kbd>V</kbd> Stimme · <kbd>R</kbd> wiederholen · <kbd>⇧R</kbd> langsam · <kbd>Leertaste</kbd> Pause · <kbd>Esc</kbd> beenden</p>
         </div>
         <p class="center small muted"><span id="appVersion"></span> · <button id="checkUpdate" class="link">Nach Updates suchen</button> <span id="updateStatus"></span></p>
       </div>
@@ -400,7 +420,9 @@
         <p class="links">
           <button id="knowLink" class="link">Kann ich schon</button>
           <button id="replay" class="link">Wiederholen</button>
+          <button id="replaySlow" class="link" aria-label="Langsam wiederholen">🐢 Langsam</button>
           <button id="nextLink" class="link">Weiter ▸</button>
+          <button id="pauseLink" class="link phone-only">⏸ Pause</button>
         </p>
         <p id="count" class="muted small center"></p>
       </div>
@@ -460,19 +482,19 @@
     <button id="wordCardClose" class="icon wc-close" aria-label="Schließen">✕</button>
     <div id="wordCardBody"></div>
   </div>
-  <script src="app/lang.js?v=4"></script>
-  <script src="app/course.js?v=4"></script>
-  <script src="app/dialogues.js?v=4"></script>
-  <script src="app/songs.js?v=4"></script>
-  <script src="app/letters.js?v=4"></script>
-  <script src="app/audio-manifest.js?v=4"></script>
-  <script src="app/audio-timing.js?v=4"></script>
-  <script src="app/audio-fixed.js?v=4"></script>
-  <script src="app/native-audio.js?v=4"></script>
-  <script src="app/etymology.js?v=4"></script>
-  <script src="app/lexicon.js?v=4"></script>
-  <script src="app/tones.js?v=4"></script>
-  <script src="app/drills.js?v=4"></script>
-  <script src="app/app.js?v=4"></script>
+  <script src="app/lang.js?v=5"></script>
+  <script src="app/course.js?v=5"></script>
+  <script src="app/dialogues.js?v=5"></script>
+  <script src="app/songs.js?v=5"></script>
+  <script src="app/letters.js?v=5"></script>
+  <script src="app/audio-manifest.js?v=5"></script>
+  <script src="app/audio-timing.js?v=5"></script>
+  <script src="app/audio-fixed.js?v=5"></script>
+  <script src="app/native-audio.js?v=5"></script>
+  <script src="app/etymology.js?v=5"></script>
+  <script src="app/lexicon.js?v=5"></script>
+  <script src="app/tones.js?v=5"></script>
+  <script src="app/drills.js?v=5"></script>
+  <script src="app/app.js?v=5"></script>
 </body>
 </html>
