@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 756 recorded so far.
+For a woman: these are the forms a woman says. 0 of 759 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -130,8 +130,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Spanish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `aa5d0afa6b` | quiero | KJE-ro | ich will |  |
-| `006f9619a6` | quisiera un agua, por favor | ki-ßJE-ra un A-gua, por fa-BOR | ich hätte gern ein Wasser, bitte |  |
+| `558a30f1b9` | le encargo un agua, por favor | le en-KAR-go un A-gua, por fa-BOR | ich hätte gern ein Wasser, bitte |  |
 | `7bd703cd22` | un agua, por favor | un A-gua, por fa-BOR | part of: ich hätte gern ein Wasser, bitte |  |
+| `006f9619a6` | quisiera un agua, por favor |  | example in the note for: ich hätte gern ein Wasser, bitte |  |
 | `41cdc98fce` | no quiero | no KJE-ro | ich will nicht |  |
 | `2fb92ddcf2` | ¿quieres café? | ¿KJE-res ka-FE? | willst du Kaffee? |  |
 | `fd3d44f63d` | tengo | TEN-go | ich habe |  |
@@ -517,7 +518,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3ea6f416da` | soy yo | ßoj jo | ich bin's |  |
 | `89dd78f57a` | ¿me escuchas? | ¿me es-KU-tschas? | hörst du mich? |  |
 | `1cbe606ab1` | no te escucho | no te es-KU-tscho | ich höre dich nicht |  |
-| `8f82408f0b` | te llamo luego | te JA-mo LUE-go | ich rufe dich später an |  |
+| `59a253cd68` | ahorita te marco | a-o-RI-ta te MAR-ko | ich rufe dich später an |  |
+| `8f82408f0b` | te llamo luego |  | example in the note for: ich rufe dich später an |  |
 | `5bda2f3d36` | mándame un mensaje | MAN-da-me un men-ßA-che | schick mir eine Nachricht |  |
 | `88c58bfc5c` | por WhatsApp | por UATS-ap | über WhatsApp |  |
 | `e5f9c84a49` | hablamos luego | a-BLA-mos LUE-go | wir sprechen uns später |  |
@@ -525,7 +527,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c10e2f183d` | ¡hola! soy yo. ¿me escuchas? | ¡O-la! ßoj jo. ¿me es-KU-tschas? | conversation: Hallo! Ich bin's. Hörst du mich? |  |
 | `c7670fffeb` | ¿quién habla? no te escucho. | ¿kjen A-bla? no te es-KU-tscho. | conversation: Wer spricht da? Ich höre dich nicht. |  |
 | `05606aa96a` | ¡soy yo, tu amiga! | ¡ßoj jo, tu a-MI-ga! | conversation: Ich bin's, deine Freundin! |  |
-| `16573ccba8` | ah, perdón. te llamo luego. | a, per-DON. te JA-mo LUE-go. | conversation: Ah, Entschuldigung. Ich rufe dich später an. |  |
+| `d628623619` | ah, perdón. ahorita te marco. | a, per-DON. a-o-RI-ta te MAR-ko. | conversation: Ah, Entschuldigung. Ich rufe dich später an. |  |
 | `7396604c4c` | mejor mándame un mensaje por WhatsApp. | me-CHOR MAN-da-me un men-ßA-che por UATS-ap. | conversation: Schick mir lieber eine Nachricht über WhatsApp. |  |
 | `5e1c65f132` | sale. hablamos luego. | ßA-le. a-BLA-mos LUE-go. | conversation: Okay. Wir sprechen uns später. |  |
 
@@ -739,6 +741,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4edc2ee496` | perdón, no puedo | per-DON, no PUE-do | tut mir leid, ich kann nicht |  |
 | `247bc8bce5` | la próxima | la PROK-ßi-ma | nächstes Mal |  |
 | `540a910384` | me apunto | me a-PUN-to | ich bin dabei |  |
+| `b784de51e6` | confirmo |  | example in the note for: ich bin dabei |  |
 | `42575ee8bc` | hay una fiesta el sábado. ¿vas a venir? | ai U-na FJES-ta el ßA-ba-do. ¿bas a be-NIR? | conversation: Am Samstag gibt es eine Party. Wirst du kommen? |  |
 | `609bada862` | ¿quién va? | ¿kjen ba? | conversation: Wer kommt? |  |
 | `b3e8ffb3cc` | mis amigos. mi hermano también viene. te va a encantar. | mis a-MI-gos. mi er-MA-no tam-BJEN BJE-ne. te ba a en-kan-TAR. | conversation: Meine Freunde. Mein Bruder kommt auch. Es wird dir sehr gefallen. |  |

@@ -270,7 +270,7 @@ window.DIALOGUES = {
       { who: 'B', th: '¡hola! soy yo. ¿me escuchas?', rom: '¡O-la! ßoj jo. ¿me es-KU-tschas?', en: 'Hallo! Ich bin\'s. Hörst du mich?' },
       { who: 'A', th: '¿quién habla? no te escucho.', rom: '¿kjen A-bla? no te es-KU-tscho.', en: 'Wer spricht da? Ich höre dich nicht.' },
       { who: 'B', th: '¡soy yo, tu {amigo|amiga}!', rom: '¡ßoj jo, tu {a-MI-go|a-MI-ga}!', en: 'Ich bin\'s, {dein Freund|deine Freundin}!' },
-      { who: 'A', th: 'ah, perdón. te llamo luego.', rom: 'a, per-DON. te JA-mo LUE-go.', en: 'Ah, Entschuldigung. Ich rufe dich später an.' },
+      { who: 'A', th: 'ah, perdón. ahorita te marco.', rom: 'a, per-DON. a-o-RI-ta te MAR-ko.', en: 'Ah, Entschuldigung. Ich rufe dich später an.' },
       { who: 'B', th: 'mejor mándame un mensaje por WhatsApp.', rom: 'me-CHOR MAN-da-me un men-ßA-che por UATS-ap.', en: 'Schick mir lieber eine Nachricht über WhatsApp.' },
       { who: 'A', th: 'sale. hablamos luego.', rom: 'ßA-le. a-BLA-mos LUE-go.', en: 'Okay. Wir sprechen uns später.' },
     ],

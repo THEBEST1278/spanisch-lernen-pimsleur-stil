@@ -33,14 +33,4 @@ These are the phrases the author is least sure of:
 
 | Phrase id | Question |
 |---|---|
-| `id-like-water` | *quisiera un agua*: natural, or *me da un agua*? |
-| `stop-here` | Is *aquí, por favor* what people say to a taxi driver? Or *aquí me bajo*? |
-| `ac-broken` | *el aire no funciona*: natural? |
-| `transfer` | *¿aceptan transferencia?*: what people ask at a shop? |
-| `cool`, `how-cool` | *¡qué padre!* and *¡qué chido!*: both fine for learners? |
-| `count-me-in` | *me apunto*: common in Mexico, or more Spain? |
-| `holiday-plans` | *el puente* for a long weekend: natural? |
-| `call-back` | *te llamo luego* or *te marco al rato*? |
-| `sunscreen` | *bloqueador* is the Mexican word? |
-| `okay` | *¡órale!*: is the meaning given fair? |
 | Pronunciation | The guide writes *ll* and *y* the same, and *z* and *ce/ci* as an s. Good defaults? |
